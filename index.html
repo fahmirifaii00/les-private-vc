@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Privat Online</title>
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>
+
+    <header>
+        <h1>Selamat Datang di Les Privat Viducational!</h1>
+        <p>Solusi belajar nyaman, fokus, dan berprestasi dari rumah!</p>
+    </header>
+
+   <section class="profil-section">
+        <h2>Tentang Tentor</h2>
+        <img src="vc.jpeg" alt="Foto Profil Tentor" class="foto-profil">
+        
+        <p>Halo! Saya adalah seorang pengajar yang berpengalaman di bidangnya. Saya siap membantu putra-putri Anda memahami pelajaran dengan metode yang seru dan mudah dimengerti.</p>
+    </section>
+
+    <section>
+        <h2>Program & Jadwal Les</h2>
+        <p>Berikut adalah ketersediaan jadwal dan tarif les saat ini:</p>
+        
+        <table class="tabel-jadwal">
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Hari & Jam</th>
+                    <th>Tarif / Sesi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Kelas SD (Matematika/IPA)</td>
+                    <td>Senin & Rabu (15.30 - 17.00)</td>
+                    <td>Rp 50.000</td>
+                </tr>
+                <tr>
+                    <td>Kelas SMP (Matematika)</td>
+                    <td>Selasa & Kamis (16.00 - 17.30)</td>
+                    <td>Rp 75.000</td>
+                </tr>
+                <tr>
+                    <td>Bahasa Inggris (Umum)</td>
+                    <td>Jumat (19.00 - 20.30)</td>
+                    <td>Rp 80.000</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+<section>
+        <h2>Formulir Pendaftaran</h2>
+        <p>Silakan isi data di bawah ini untuk memesan jadwal les:</p>
+        
+        <form id="form-les">
+            <div class="input-group">
+                <label for="namaOrangTua">Nama Orang Tua:</label>
+                <input type="text" id="namaOrangTua" required placeholder="Contoh: Budi Santoso">
+            </div>
+
+            <div class="input-group">
+                <label for="namaAnak">Nama Anak:</label>
+                <input type="text" id="namaAnak" required placeholder="Contoh: Andi">
+            </div>
+
+            <div class="input-group">
+                <label for="kelasAnak">Kelas / Jenjang Sekolah:</label>
+                <select id="kelasAnak">
+                    <option value="SD">Sekolah Dasar (SD)</option>
+                    <option value="SMP">Sekolah Menengah Pertama (SMP)</option>
+                    <option value="SMA/Umum">SMA / Umum</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="pesanTambahan">Catatan Tambahan (Opsional):</label>
+                <textarea id="pesanTambahan" rows="3" placeholder="Contoh: Anak kesulitan di materi perkalian..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-kirim">Kirim Data via WhatsApp</button>
+        </form>
+    </section>
+
+
+
+    <section>
+        <h2>Hubungi Kami</h2>
+        <p>Punya pertanyaan atau ingin langsung mendaftar? Klik tombol di bawah ini:</p>
+        
+        <div class="tombol-container">
+    <a href="https://wa.me/6281374728699?text=Halo%20Kak,%20saya%20tertarik%20tanya%20soal%20les%20privatnya" target="_blank">
+        <button class="btn-wa">Hubungi via WhatsApp</button>
+    </a>
+</div>
+    </section>
+<script src="script.js"></script>
+</body>
+</html>

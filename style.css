@@ -1,0 +1,158 @@
+/* 1. Mengubah font seluruh website agar tidak kaku */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Warna latar belakang abu-abu sangat muda */
+    color: #333333; /* Warna teks abu-abu gelap agar nyaman dibaca */
+    margin: 0;
+    padding: 0;
+}
+/* --- Hiasan untuk Foto Profil --- */
+.profil-section {
+    text-align: center; /* Membuat teks dan foto di bagian profil jadi ke tengah */
+}
+
+.foto-profil {
+    width: 110px; /* Mengatur lebar foto */
+    height: 150px; /* Mengatur tinggi foto */
+    border-radius: 50px; /* Membuat foto menjadi bulat sempurna */
+    object-fit: cover; /* Agar foto tidak gepeng saat ukurannya disesuaikan */
+    border: 4px solid #4A90E2; /* Memberi bingkai biru di pinggir foto */
+    margin-bottom: 15px;
+}
+
+/* --- Hiasan untuk Tabel Jadwal --- */
+.tabel-jadwal {
+    width: 100%;
+    border-collapse: collapse; /* Menghilangkan jarak antar garis tabel */
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.tabel-jadwal th, .tabel-jadwal td {
+    border: 1px solid #dddddd; /* Garis tipis abu-abu */
+    padding: 12px;
+    text-align: left;
+}
+
+/* Mewarnai baris bagian atas (Header Tabel) */
+.tabel-jadwal th {
+    background-color: #4A90E2;
+    color: white;
+}
+
+/* Membuat baris tabel selang-seling abu-abu tipis agar mudah dibaca (Zebra Effect) */
+.tabel-jadwal tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* 2. Menghias bagian Header (Bagian Atas) */
+header {
+    background-color: #4A90E2; /* Warna biru profesional */
+    color: white; /* Warna tulisan jadi putih */
+    text-align: center; /* Tulisan ke tengah */
+    padding: 40px 20px; /* Memberi ruang di atas dan bawah tulisan */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem; /* Memperbesar ukuran judul */
+}
+
+/* 3. Menghias bagian konten (Section) agar berbentuk kotak rapi */
+section {
+    background-color: white;
+    max-width: 600px; /* Membatasi lebar kotak agar tidak terlalu melar */
+    margin: 20px auto; /* Membuat kotak berada di tengah layar */
+    padding: 20px;
+    border-radius: 8px; /* Membuat sudut kotak jadi agak bulat/tumpul */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Memberi efek bayangan halus */
+}
+
+/* 4. Menghias daftar program les (Bullet points) */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px; /* Memberi jarak antar list tarif */
+}
+
+/* Menaruh tombol tepat di tengah-tengah kotak */
+.tombol-container {
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Menghias tombol WhatsApp */
+.btn-wa {
+    background-color: #25D366; /* Warna hijau khas WhatsApp */
+    color: white;
+    font-size: 16px;
+    font-weight: bold; /* Menebalkan tulisan tombol */
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px; /* Membuat tombol lonjong bulat di ujungnya */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3); /* Bayangan hijau halus */
+    transition: all 0.3s ease; /* Animasi halus selama 0.3 detik saat berubah */
+}
+
+/* EFEK ANIMASI: Saat kursor mouse mendekati tombol */
+.btn-wa:hover {
+    background-color: #20ba59; /* Warnanya agak menggelap sedikit */
+    transform: translateY(-3px); /* Tombol sedikit melayang ke atas */
+    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.5); /* Bayangannya jadi lebih tebal */
+}
+
+/* EFEK ANIMASI: Saat tombol diklik */
+.btn-wa:active {
+    transform: translateY(-1px); /* Tombol agak turun sedikit seolah-olah membal */
+}
+
+/* --- Desain Form Pendaftaran --- */
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* Mengatur kotak input, select, dan textarea */
+.input-group input, .input-group select, .input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Agar padding tidak merusak lebar kotak */
+    font-family: inherit;
+}
+
+/* Efek saat kotak input diklik (Fokus) */
+.input-group input:focus, .input-group select:focus, .input-group textarea:focus {
+    border-color: #4A90E2;
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+/* Tombol Kirim Form */
+.btn-kirim {
+    width: 100%;
+    background-color: #25D366;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-kirim:hover {
+    background-color: #20ba59;
+}
